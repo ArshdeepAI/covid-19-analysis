@@ -1,0 +1,48 @@
+
+╔══════════════════════════════════════════════════════╗
+║     COVID-19 DATA ANALYSIS — INSIGHTS REPORT        ║
+║     Author : Arshdeep Yadav                         ║
+║     Date   : March 2026                             ║
+╚══════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1 — DATASET OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Source        : Our World in Data (OWID)
+Rows          : 4,17,680
+Columns       : 67 (reduced to 15 after cleaning)
+Countries     : 248
+Date Range    : 2020-01-01 to 2024-08-14
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2 — TOP 10 COUNTRIES BY TOTAL CASES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. United States   103.44 Million
+2. China            99.37 Million
+3. India            45.04 Million
+4. France           39.00 Million
+5. Germany          38.44 Million
+6. Brazil           37.51 Million
+7. South Korea      34.57 Million
+8. Japan            33.80 Million
+9. Italy            26.78 Million
+10. United Kingdom  24.97 Million
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3 — FORECASTING RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Model         MAPE        Verdict
+─────────────────────────────────
+ARIMA(2,1,2)  15.91%      WINNER
+Prophet       178.12%     Poor fit
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4 — BUSINESS INSIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. ARIMA outperformed Prophet for short-term forecasting
+   on declining epidemic curves.
+2. India peaked at 4 Lakh daily cases in May 2021.
+3. Omicron spread 3x faster than Delta globally.
+4. USA + China = 43% of all global reported cases.
+5. Vaccination columns had 82% missing in 2020 —
+   handled via temporal filtering, not imputation.
